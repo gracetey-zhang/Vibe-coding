@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>待办事项</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>待办事项</h1>
+        <p>保持专注，高效完成每一项任务</p>
+      </header>
+
+      <section class="todo-input" aria-label="添加任务">
+        <input id="todoInput" type="text" placeholder="输入任务内容..." maxlength="120" />
+        <button id="addBtn" type="button">添加</button>
+      </section>
+
+      <section class="todo-stats" aria-live="polite">
+        <span>未完成：<strong id="pendingCount">0</strong></span>
+        <span>已完成：<strong id="completedCount">0</strong></span>
+      </section>
+
+      <ul id="todoList" class="todo-list" aria-label="任务列表"></ul>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
